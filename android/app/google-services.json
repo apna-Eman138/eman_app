@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "596929695426",
+    "project_id": "apna-eman",
+    "storage_bucket": "apna-eman.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:596929695426:android:f3b4a34fc1778ca15c355b",
+        "android_client_info": {
+          "package_name": "com.example.apna_eman"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDp1MK408K1z2cPxzw-gTKiZlK2-88kvFc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
